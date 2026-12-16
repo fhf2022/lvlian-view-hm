@@ -8,11 +8,13 @@
     <a href="https://appgallery.huawei.com/link/invite-test-wap?taskId=a27ff0f8be31418852bb4465b727395f&amp;invitationCode=684SbeAJ8ao">加入邀请测试</a> ·
     <a href="docs/USER_GUIDE.md">使用说明</a> ·
     <a href="CHANGELOG.md">更新记录</a> ·
-    <a href="docs/DEVELOPMENT.md">开发与构建</a> ·
+    <a href="docs/DEVELOPMENT.md">历史版本构建</a> ·
     <a href="docs/README.md">文档目录</a> ·
     <a href="https://github.com/fhf2022/lvlian-view-hm/issues">问题反馈</a>
   </p>
 </div>
+
+> **源码与发布说明**　[1.0.21](https://github.com/fhf2022/lvlian-view-hm/tree/v1.0.21) 是最后一个公开源码的版本。后续版本采用闭源开发，仍可在本仓库下载正式安装包、查看更新记录和使用说明、提交问题。历史源码与第三方组件保留原有权利和许可声明。
 
 ## 项目介绍
 
@@ -41,7 +43,7 @@ TV 基础布局代码暂时保留，当前发布包不声明 `tv`，不作为智
 ## 开始使用
 
 1. 准备一台可访问的绿联 NAS，确认云盘 ID、NAS 账号及目录访问权限。
-2. 在华为应用市场搜索「联文件」获取已上架版本，或从 [GitHub Releases](https://github.com/fhf2022/lvlian-view-hm/releases/latest) 获取正式签名包。自行构建请参考[开发说明](docs/DEVELOPMENT.md)；仓库源码可能领先于应用市场版本。
+2. 在华为应用市场搜索「联文件」获取已上架版本，或从 [GitHub Releases](https://github.com/fhf2022/lvlian-view-hm/releases/latest) 获取正式签名包。如需构建历史版本，请参考 [1.0.21 开发说明](https://github.com/fhf2022/lvlian-view-hm/blob/v1.0.21/docs/DEVELOPMENT.md)。
 3. 首次打开完成隐私确认后登录。图库读取授权用于整相册上传；通知授权用于显示后台传输进度。
 
 体验测试版本：点击[华为应用市场邀请测试](https://appgallery.huawei.com/link/invite-test-wap?taskId=a27ff0f8be31418852bb4465b727395f&invitationCode=684SbeAJ8ao)，按页面提示参与。
@@ -66,9 +68,9 @@ TV 基础布局代码暂时保留，当前发布包不声明 `tv`，不作为智
 - **后台传输需要系统保护。** 通知与相关通知渠道可用、后台保护申请成功时，切换应用或锁屏后可继续；保护不可用时转为前台传输。强制停止进程或重启设备后不保证自动执行。
 - **离线浏览依赖已有缓存。** 未缓存的目录和原图仍需要连接 NAS；首次使用、所有 NAS 型号和所有媒体格式不承诺完全兼容。
 
-## 开发导航
+## 历史源码导航（截至 1.0.21）
 
-工程使用 ArkTS、ArkUI 和 Stage 模型，应用包名为 `cn.fhf.linkfiles`。版本以 [`AppScope/app.json5`](AppScope/app.json5) 为准。
+工程使用 ArkTS、ArkUI 和 Stage 模型，应用包名为 `cn.fhf.linkfiles`。最新发布版本请查看 [Releases](https://github.com/fhf2022/lvlian-view-hm/releases/latest)。
 
 ```text
 entry/src/main/ets/
